@@ -1,0 +1,33 @@
+[project]
+name = "nahuatl-frontmatter"
+version = "0.1.0"
+description = "Shared frontmatter parsing library for Obsidian vault tools"
+authors = [
+    {name = "Philip Borenstein"}
+]
+requires-python = ">=3.10"
+dependencies = [
+    "python-frontmatter>=1.0.0",
+    "ruamel.yaml>=0.17.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_classes = "Test*"
+python_functions = "test_*"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
