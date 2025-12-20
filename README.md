@@ -12,13 +12,20 @@ Shared frontmatter parsing library for Obsidian vault tools.
 
 ## Installation
 
+This package is distributed as a Git repository. Install it directly from GitHub:
+
 ```bash
-# Install with uv
-uv add nahuatl-frontmatter
+# Install with uv (recommended)
+uv add git+https://github.com/yourusername/nahuatl-frontmatter.git
+
+# Or install a specific version/tag
+uv add git+https://github.com/yourusername/nahuatl-frontmatter.git@v0.1.0
 
 # Or with pip
-pip install nahuatl-frontmatter
+pip install git+https://github.com/yourusername/nahuatl-frontmatter.git
 ```
+
+**Note:** Replace `yourusername` with your actual GitHub username once the repository is pushed.
 
 ## Quick Start
 
@@ -172,15 +179,46 @@ This library is lightweight and focused on frontmatter operations.
 
 ## Development
 
+### Setup
+
 ```bash
+# Clone the repository
+git clone https://github.com/yourusername/nahuatl-frontmatter.git
+cd nahuatl-frontmatter
+
 # Install dependencies
 uv sync
 
 # Run tests
 uv run pytest tests/
 
-# Install for development
+# Install for local development
 uv pip install -e .
+```
+
+### Publishing Updates
+
+When you make changes and want to use the new version in other projects:
+
+```bash
+# 1. Commit your changes
+git add .
+git commit -m "Description of changes"
+
+# 2. Tag a new version
+git tag v0.1.1
+git push origin main --tags
+
+# 3. Update in other projects
+cd ../your-other-project
+uv add git+https://github.com/yourusername/nahuatl-frontmatter.git@v0.1.1
+```
+
+Or install the latest development version without tagging:
+
+```bash
+# Install latest from main branch
+uv add git+https://github.com/yourusername/nahuatl-frontmatter.git@main
 ```
 
 ## Testing
@@ -199,13 +237,12 @@ uv run pytest tests/ -v
 
 ## License
 
-MIT License - see LICENSE file for details.
+MIT License
 
 ## Projects Using This Library
 
 - **temoa** - Local semantic search for Obsidian vaults
 - **tagex** - Tag extraction and analysis for Obsidian
-- **tequitl** - Character-based AI agent system for Obsidian
 
 ## Contributing
 
@@ -215,6 +252,3 @@ This library serves specific projects but contributions are welcome. Please ensu
 2. New features have tests
 3. API remains simple and focused
 
-## Acknowledgments
-
-Built for the nahuatl-projects ecosystem by Philip Borenstein.
