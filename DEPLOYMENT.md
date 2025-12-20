@@ -19,7 +19,7 @@ This guide walks you through setting up this package for Git-based distribution 
 cd /Users/philip/projects/nahuatl-projects/nahuatl-frontmatter
 
 # Add the remote
-git remote add origin https://github.com/YOUR_USERNAME/nahuatl-frontmatter.git
+git remote add origin https://github.com/pborenstein/nahuatl-frontmatter.git
 
 # Push code
 git branch -M main
@@ -43,7 +43,7 @@ Replace `yourusername` in README.md with your actual GitHub username:
 
 ```bash
 # Find and replace in README.md
-sed -i '' 's/yourusername/YOUR_ACTUAL_USERNAME/g' README.md
+sed -i '' 's/yourusername/pborenstein/g' README.md
 git add README.md
 git commit -m "Update GitHub username in README"
 git push
@@ -57,19 +57,19 @@ Once pushed to GitHub, install from any project:
 
 ```bash
 # Install latest version
-uv add git+https://github.com/YOUR_USERNAME/nahuatl-frontmatter.git
+uv add git+https://github.com/pborenstein/nahuatl-frontmatter.git
 
 # Or install specific version
-uv add git+https://github.com/YOUR_USERNAME/nahuatl-frontmatter.git@v0.1.0
+uv add git+https://github.com/pborenstein/nahuatl-frontmatter.git@v0.1.0
 
 # Or install from main branch (latest development)
-uv add git+https://github.com/YOUR_USERNAME/nahuatl-frontmatter.git@main
+uv add git+https://github.com/pborenstein/nahuatl-frontmatter.git@main
 ```
 
 ### With pip
 
 ```bash
-pip install git+https://github.com/YOUR_USERNAME/nahuatl-frontmatter.git
+pip install git+https://github.com/pborenstein/nahuatl-frontmatter.git
 ```
 
 ### In pyproject.toml
@@ -79,7 +79,7 @@ You can also add it as a dependency in other projects:
 ```toml
 [project]
 dependencies = [
-    "nahuatl-frontmatter @ git+https://github.com/YOUR_USERNAME/nahuatl-frontmatter.git@v0.1.0",
+    "nahuatl-frontmatter @ git+https://github.com/pborenstein/nahuatl-frontmatter.git@v0.1.0",
 ]
 ```
 
@@ -116,11 +116,11 @@ git push origin v0.1.1
 cd /path/to/other-project
 
 # Update to latest version
-uv add git+https://github.com/YOUR_USERNAME/nahuatl-frontmatter.git@v0.1.1
+uv add git+https://github.com/pborenstein/nahuatl-frontmatter.git@v0.1.1
 
 # Or force reinstall
 uv remove nahuatl-frontmatter
-uv add git+https://github.com/YOUR_USERNAME/nahuatl-frontmatter.git@v0.1.1
+uv add git+https://github.com/pborenstein/nahuatl-frontmatter.git@v0.1.1
 ```
 
 ## Version Management
@@ -155,7 +155,7 @@ If your repository is private, you may need authentication:
 
 ```bash
 # Use SSH URL instead of HTTPS
-uv add git+ssh://git@github.com/YOUR_USERNAME/nahuatl-frontmatter.git
+uv add git+ssh://git@github.com/pborenstein/nahuatl-frontmatter.git
 ```
 
 Make sure you have SSH keys set up with GitHub:
@@ -167,7 +167,7 @@ https://docs.github.com/en/authentication/connecting-to-github-with-ssh
 2. Use in URL:
 
 ```bash
-uv add git+https://YOUR_TOKEN@github.com/YOUR_USERNAME/nahuatl-frontmatter.git
+uv add git+https://YOUR_TOKEN@github.com/pborenstein/nahuatl-frontmatter.git
 ```
 
 **Warning**: Don't commit tokens to your code!
@@ -193,7 +193,7 @@ uv cache clean
 pip cache purge
 
 # Reinstall
-uv add git+https://github.com/YOUR_USERNAME/nahuatl-frontmatter.git --reinstall
+uv add git+https://github.com/pborenstein/nahuatl-frontmatter.git --reinstall
 ```
 
 ### Changes not showing up
@@ -230,7 +230,7 @@ After initial setup:
    ```bash
    cd ~/test-project
    uv init
-   uv add git+https://github.com/YOUR_USERNAME/nahuatl-frontmatter.git
+   uv add git+https://github.com/pborenstein/nahuatl-frontmatter.git
    ```
 4. Start using in temoa, tagex, and other projects!
 

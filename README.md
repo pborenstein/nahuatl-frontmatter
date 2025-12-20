@@ -16,16 +16,14 @@ This package is distributed as a Git repository. Install it directly from GitHub
 
 ```bash
 # Install with uv (recommended)
-uv add git+https://github.com/yourusername/nahuatl-frontmatter.git
+uv add git+https://github.com/pborenstein/nahuatl-frontmatter.git
 
 # Or install a specific version/tag
-uv add git+https://github.com/yourusername/nahuatl-frontmatter.git@v0.1.0
+uv add git+https://github.com/pborenstein/nahuatl-frontmatter.git@v0.1.0
 
 # Or with pip
-pip install git+https://github.com/yourusername/nahuatl-frontmatter.git
+pip install git+https://github.com/pborenstein/nahuatl-frontmatter.git
 ```
-
-**Note:** Replace `yourusername` with your actual GitHub username once the repository is pushed.
 
 ## Quick Start
 
@@ -183,7 +181,7 @@ This library is lightweight and focused on frontmatter operations.
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/nahuatl-frontmatter.git
+git clone https://github.com/pborenstein/nahuatl-frontmatter.git
 cd nahuatl-frontmatter
 
 # Install dependencies
@@ -211,14 +209,14 @@ git push origin main --tags
 
 # 3. Update in other projects
 cd ../your-other-project
-uv add git+https://github.com/yourusername/nahuatl-frontmatter.git@v0.1.1
+uv add git+https://github.com/pborenstein/nahuatl-frontmatter.git@v0.1.1
 ```
 
 Or install the latest development version without tagging:
 
 ```bash
 # Install latest from main branch
-uv add git+https://github.com/yourusername/nahuatl-frontmatter.git@main
+uv add git+https://github.com/pborenstein/nahuatl-frontmatter.git@main
 ```
 
 ## Testing
