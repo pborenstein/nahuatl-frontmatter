@@ -20,8 +20,14 @@ warnings.filterwarnings('ignore', category=Warning)
 
 @contextmanager
 def suppress_stderr():
-    """Suppress stderr output at the file descriptor level (for C libraries)."""
-    stderr_fd = sys.stderr.fileno()
+    """Suppress stderr output at the file descriptor level (for C libraries).
+
+    Uses fd 2 directly: C libraries write there whatever sys.stderr is, and
+    sys.stderr.fileno() raises when stderr has been replaced (click's
+    CliRunner, pytest capture), which made parse_content() return no
+    frontmatter at all.
+    """
+    stderr_fd = 2
     old_stderr = os.dup(stderr_fd)
     devnull = os.open(os.devnull, os.O_WRONLY)
     try:

@@ -169,3 +169,12 @@ Content.
     # PyYAML automatically converts dates to date objects
     assert str(metadata["metadata"]["created"]) == "2024-01-15"
     assert metadata["metadata"]["author"] == "test"
+
+
+def test_parse_content_with_replaced_stderr(monkeypatch):
+    """sys.stderr without a file descriptor (CliRunner, capture) must not drop frontmatter."""
+    import io
+    monkeypatch.setattr("sys.stderr", io.StringIO())
+    metadata, body = parse_content("---\ntype: gleaning\n---\n\nBody\n")
+    assert metadata == {"type": "gleaning"}
+    assert body.strip() == "Body"
